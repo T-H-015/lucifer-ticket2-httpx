@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Local / debug artifacts
+config/* copy.py
+debug_*.html
+*.log
+_*.html
+_*.js
+_*.txt
